@@ -8,6 +8,7 @@ const router = Router();
 router.post('/register', authController.register);
 
 // POST /api/auth/login
+// for github test
 router.post('/login', authController.login);
 
 // GET /api/auth/me  (protected)
